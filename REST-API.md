@@ -1,5 +1,3 @@
-## REST API
-
 ### Authentication
 
 All API calls require [basic authentication](https://en.wikipedia.org/wiki/Basic_access_authentication#Client_side).
