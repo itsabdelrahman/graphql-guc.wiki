@@ -6,5 +6,5 @@
 
 <p align="center">Welcome to the GUC API wiki!</p>
 
-### Contents
-- [Private GUC Mobile API Documentation]()
+#### Contents
+- [Private GUC Mobile API Documentation](https://github.com/ar-maged/graphql-guc/wiki/Private-GUC-Mobile-API-Documentation)
