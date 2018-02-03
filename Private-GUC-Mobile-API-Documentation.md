@@ -36,7 +36,7 @@ ___
 
 ___
 
-##### Sample POST `x-www-form-urlencoded` data
+##### Sample `x-www-form-urlencoded` data
 - `username`: `john.doe`
 - `password`: `123456`
 - `clientVersion`: `1.3`
